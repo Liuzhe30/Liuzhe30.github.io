@@ -74,8 +74,6 @@ Academic Advisor: [Prof. Han Wang](https://iso.nenu.edu.cn/info/1094/1842.htm)
 _In revision, npj Digital Medicine_. (2026 IF=18.0)[[Paper]](https://www.medrxiv.org/content/10.64898/2026.05.18.26353005v1)[[Code]](https://github.com/cccccxw0909/Dr.BUG)[[Demo]](https://doi.org/10.6084/m9.figshare.32221362)
 - Zhaohui Du#, Dongzhan Zhou#, Minting Pan#, Jiaming Gu, Xiwen Cao, Qingwu Zeng, Huanbo Jin, Quan Lu, Zhe Wang\*, Han Wang\*, **<u>Zhe Liu*</u>**. Learning from deployment in embodied materials chemistry automation.    
 _In revision, Rare Metals_. (2026 IF=12.1)[[Code]](https://github.com/no-guess/MICA/)
-- Hui Jin#, Yihang Bao#, Jingtong Zhao, Weidi Wang, **<u>Zhe Liu*</u>**, Guan Ning Lin\*. LuminRX: An Efficient Multi-Task Deep Learning Framework Using Pathogenicity Signals to Guide and Explain Protein Mutation-Driven Drug Resistance.  
-_In revision, Bioengineering_. (2026 IF=4.4)[[Code]](https://github.com/RoarBoil/LuminRX)
 - Zhaohui Du, Zhe Wang\*, Dongzhan Zhou, Minting Pan, Hongmei Fei, Xiwen Cao, Ting Xiao, Qi Wang, Huanbo Jin, Jiaming Gu, Quan Lu, **<u>Zhe Liu*</u>**. BioProVLA-Agent: An Affordable, Protocol-Driven, Vision-Enhanced VLA-Enabled Embodied Multi-Agent System with Closed-Loop-Capable Reasoning for Biological Laboratory Manipulation.  
 _In preparation_.[[Paper]](https://arxiv.org/abs/2605.07306)[[Code]](https://github.com/no-guess/BioProVLA-Agent)
 - Qingwu Zeng, Wenxiang Cai, Renchong Tian, Qi Wang, Dongzhan Zhou, Minting Pan, Hai Yang, **<u>Zhe Liu*</u>**, Guan Ning Lin\*, Zhe Wang\*. BaiZe: A Multi-View Dynamic Framework for Simulating and Interpreting Cellular Responses Across Perturbation Contexts.  
@@ -88,22 +86,24 @@ _In preparation_.[[Code]](https://github.com/TRCDHH/scLinformer)
 _In preparation_.[[Paper]](https://doi.org/10.48550/arXiv.2606.12936)[[Code]](https://github.com/hbhuiyou/Pipette)[[Demo]](https://doi.org/10.6084/m9.figshare.33002510)
 - **<u>Zhe Liu</u>#**, Quan Lu#, Zhaohui Du#, Zhe Wang\*, Huanbo Jin, Jiaming Gu, Qi Wang, Ting Xiao, Minting Pan, Dongzhan Zhou. BioVLN: A Simulation Platform for Visual Language Navigation in Biomedical Laboratories.  
 _In preparation_.[[Paper]](https://arxiv.org/abs/2607.26914)[[Code]](https://github.com/ActiveButterflies/BioVLN)
-- **<u>Zhe Liu</u>#**,  Jiaming Gu#, Zhaohui Du#, Zhe Wang\*, Huanbo Jin, Quan Lu, Qi Wang, Ting Xiao, Minting Pan, Dongzhan Zhou. ProtoAct: Turning Wet-Lab Protocols into Embodied Robotic Actions.  
-_In preparation_.[[Paper]](https://arxiv.org/html/2608.01690v1)[[Code]](https://github.com/gjm112233/ProtoAct)
 - Jing Qu#, **<u>Zhe Liu</u>#**, Li Zhang#, Jian Zhao, Zhejun Kuang, Xizeng Zong, Ruirui Cai, Yunkai Li, Kangwei Geng, Shunlin Zhao, Boquan Hai, Ruoting Tian, Guixia Liu\*, Chao Zhang\*, Han Wang\*. A Context-Aware Reliability Atlas of Human DNA Methylation Clocks.  
 _In preparation_.[[Code]](https://github.com/NENUBioCompute/MethylationEvaluation)[[Demo]](https://dnamclock.com/)
 
 ## 2026
 - Zhejun Kuang#, Yunkai Li#, **<u>Zhe Liu#</u>**, Jian Zhao\*, Lijuan Shi, Akira-Kawai, Han Wang\*. Trends Assessment of the Genetic Mutation Induced Protein-Protein Interaction Variation via Protein Large Language Driven Method.  
 _Nature Communications, accepted_. (2026 IF=18.1)[[Paper]](https://www.biorxiv.org/content/10.1101/2025.05.23.655070v1)[[Code]](https://github.com/NENUBioCompute/TAPPI)
+- **<u>Zhe Liu</u>#**,  Jiaming Gu#, Zhaohui Du#, Zhe Wang\*, Huanbo Jin, Quan Lu, Qi Wang, Ting Xiao, Minting Pan, Dongzhan Zhou. ProtoAct: Turning Wet-Lab Protocols into Embodied Robotic Actions.  
+_The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027), accepted_.[[Paper]](https://arxiv.org/html/2608.01690v1)[[Code]](https://github.com/gjm112233/ProtoAct)
+- Yihang Bao#, **<u>Zhe Liu#</u>**, Fangyi Zhao#, Wenhao Li, Hui Jin, Guan Ning Lin\*. Bridging Local-Global Transmembrane Protein Contexts with Contrastive Pretraining for Alignment-Free Pathogenicity Prediction.  
+_Briefing in Bioinformatics_. (2026 IF=7.3)[[Paper]](https://academic.oup.com/bib/article/27/4/bbag352/8724531)[[Code]](https://github.com/RoarBoil/Memo-Patho)
 - Zhejun Kuang#, Yunkai Li#, Yihang Bao#, Shengyang Zhou, Zeqi Dong, Weidi Wang, Guan Ning Lin\*, Han Wang\*, **<u>Zhe Liu*</u>**. A Dialogue-Guided Workflow for Automated RNA Region–Ligand Modeling.  
 _Frontiers of Computer Science_. (2026 IF=7.3)[[Paper]](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-60013-1)[[Code]](https://github.com/kai3171/LargeR)
 - Zhejun Kuang#, Yunkai Li#, Yihang Bao#, Shengyang Zhou, Zeqi Dong, Weidi Wang, Guan Ning Lin\*, Han Wang\*, **<u>Zhe Liu*</u>**. RLAgent: retrieval-augmented LLM agents for code-free RNA region-ligand interaction modeling.  
 _Health Information Science and Systems_. (2026 IF=4.4)[[Paper]](https://link.springer.com/article/10.1007/s13755-026-00483-6)[[Code]](https://github.com/Liuzhe30/RLAgent)
 - Hui Jin, Yihang Bao, Wenhao Li, Chengyi Yang, Weidi Wang, Wenxiang Cai, **<u>Zhe Liu*</u>**, Guan Ning Lin\*. Systematic Benchmarking of DNA Sequence Encoding Strategies for Predicting Regulatory Effects of Non-Coding SNPs.  
 _International Journal of Molecular Sciences_. (2026 IF=5.4)[[Paper]](https://www.mdpi.com/1422-0067/27/15/6657)[[Code]](https://github.com/Liuzhe30/DNAMutBenchMark)
-- Yihang Bao#, **<u>Zhe Liu#</u>**, Fangyi Zhao#, Wenhao Li, Hui Jin, Guan Ning Lin\*. Bridging Local-Global Transmembrane Protein Contexts with Contrastive Pretraining for Alignment-Free Pathogenicity Prediction.  
-_Briefing in Bioinformatics_. (2026 IF=7.3)[[Paper]](https://academic.oup.com/bib/article/27/4/bbag352/8724531)[[Code]](https://github.com/RoarBoil/Memo-Patho)
+- Hui Jin#, Yihang Bao#, Jingtong Zhao, Weidi Wang, **<u>Zhe Liu*</u>**, Guan Ning Lin\*. LuminRX: An Efficient Multi-Task Deep Learning Framework Using Pathogenicity Signals to Guide and Explain Protein Mutation-Driven Drug Resistance.  
+_Bioengineering, accepted_. (2026 IF=4.4)[[Code]](https://github.com/RoarBoil/LuminRX)
 - Hui Jin, **<u>Zhe Liu*</u>**, Zhuopeng Jia\*. EnzyDiff: Modeling mutation-induced enzyme activity distributions using diffusion model.  
 _Science Progress_. (2026 IF=2.6)[[Paper]](https://doi.org/10.1177/00368504261489697)[[Code]](https://github.com/Liuzhe30/EnzyDiff)
 - **<u>Zhe Liu</u>**, Weidi Wang\*. DyTAC: A Digital Twin Framework for Modeling Chromatin Accessibility and 3D Genome Dynamics during T-cell Activation.  
