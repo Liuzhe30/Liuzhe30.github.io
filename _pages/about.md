@@ -103,7 +103,7 @@ _Health Information Science and Systems_. (2026 IF=4.4)[[Paper]](https://link.sp
 - Hui Jin, Yihang Bao, Wenhao Li, Chengyi Yang, Weidi Wang, Wenxiang Cai, **<u>Zhe Liu*</u>**, Guan Ning Lin\*. Systematic Benchmarking of DNA Sequence Encoding Strategies for Predicting Regulatory Effects of Non-Coding SNPs.  
 _International Journal of Molecular Sciences_. (2026 IF=5.4)[[Paper]](https://www.mdpi.com/1422-0067/27/15/6657)[[Code]](https://github.com/Liuzhe30/DNAMutBenchMark)
 - Hui Jin#, Yihang Bao#, Jingtong Zhao, Weidi Wang, **<u>Zhe Liu*</u>**, Guan Ning Lin\*. LuminRX: An Efficient Multi-Task Deep Learning Framework Using Pathogenicity Signals to Guide and Explain Protein Mutation-Driven Drug Resistance.  
-_Bioengineering, accepted_. (2026 IF=4.4)[[Code]](https://github.com/RoarBoil/LuminRX)
+_Bioengineering_. (2026 IF=4.4)[[Paper]](https://www.mdpi.com/2306-5354/13/12/1478)[[Code]](https://github.com/RoarBoil/LuminRX)
 - Hui Jin, **<u>Zhe Liu*</u>**, Zhuopeng Jia\*. EnzyDiff: Modeling mutation-induced enzyme activity distributions using diffusion model.  
 _Science Progress_. (2026 IF=2.6)[[Paper]](https://doi.org/10.1177/00368504261489697)[[Code]](https://github.com/Liuzhe30/EnzyDiff)
 - **<u>Zhe Liu</u>**, Weidi Wang\*. DyTAC: A Digital Twin Framework for Modeling Chromatin Accessibility and 3D Genome Dynamics during T-cell Activation.  
