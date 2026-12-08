@@ -91,7 +91,7 @@ _In preparation_.[[Code]](https://github.com/NENUBioCompute/MethylationEvaluatio
 
 ## 2026
 - Zhejun Kuang#, Yunkai Li#, **<u>Zhe Liu#</u>**, Jian Zhao\*, Lijuan Shi, Akira-Kawai, Han Wang\*. Trends Assessment of the Genetic Mutation Induced Protein-Protein Interaction Variation via Protein Large Language Driven Method.  
-_Nature Communications, accepted_. (2026 IF=18.1)[[Paper]](https://www.biorxiv.org/content/10.1101/2025.05.23.655070v1)[[Code]](https://github.com/NENUBioCompute/TAPPI)
+_Nature Communications_. (2026 IF=18.1)[[Paper]](https://www.nature.com/articles/s41467-026-80260-x)[[Code]](https://github.com/NENUBioCompute/TAPPI)
 - **<u>Zhe Liu</u>#**,  Jiaming Gu#, Zhaohui Du#, Zhe Wang\*, Huanbo Jin, Quan Lu, Qi Wang, Ting Xiao, Minting Pan, Dongzhan Zhou. ProtoAct: Turning Wet-Lab Protocols into Embodied Robotic Actions.  
 _The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027), accepted_.[[Paper]](https://arxiv.org/html/2608.01690v1)[[Code]](https://github.com/gjm112233/ProtoAct)
 - Yihang Bao#, **<u>Zhe Liu#</u>**, Fangyi Zhao#, Wenhao Li, Hui Jin, Guan Ning Lin\*. Bridging Local-Global Transmembrane Protein Contexts with Contrastive Pretraining for Alignment-Free Pathogenicity Prediction.  
