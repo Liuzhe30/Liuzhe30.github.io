@@ -88,6 +88,8 @@ _In preparation_.[[Paper]](https://doi.org/10.48550/arXiv.2606.12936)[[Code]](ht
 _In preparation_.[[Paper]](https://arxiv.org/abs/2607.26914)[[Code]](https://github.com/ActiveButterflies/BioVLN)
 - Jing Qu#, **<u>Zhe Liu</u>#**, Li Zhang#, Jian Zhao, Zhejun Kuang, Xizeng Zong, Ruirui Cai, Yunkai Li, Kangwei Geng, Shunlin Zhao, Boquan Hai, Ruoting Tian, Guixia Liu\*, Chao Zhang\*, Han Wang\*. A Context-Aware Reliability Atlas of Human DNA Methylation Clocks.  
 _In preparation_.[[Code]](https://github.com/NENUBioCompute/MethylationEvaluation)[[Demo]](https://dnamclock.com/)
+- Zeqi Dong#, Yunkai Li#, Hongrui You, Yinuo Wu, Sixiang Liu, **<u>Zhe Liu*</u>**, Han Wang\*. Decoding the epitranscriptome across species and cellular contexts with RMSherlock.
+_In preparation_.[[Code]](https://github.com/dongzq392/RMSherlock/)
 
 ## 2026
 - Zhejun Kuang#, Yunkai Li#, **<u>Zhe Liu#</u>**, Jian Zhao\*, Lijuan Shi, Akira-Kawai, Han Wang\*. Trends Assessment of the Genetic Mutation Induced Protein-Protein Interaction Variation via Protein Large Language Driven Method.  
